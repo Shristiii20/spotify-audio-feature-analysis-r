@@ -25,9 +25,9 @@ Accepted as a poster contribution at **useR! 2026**, an international conference
 - **Institution:** Indian Institute of Information Technology Una
 
 
-[Research Report](./report) |
-[Conference Poster](./poster) |
-[Conference Certificate](./conference/certificate.png)
+- [Research Report](./report) 
+- [Conference Poster](./poster) 
+- [Conference Certificate](./conference/certificate.png)
 
 
 ## Dataset
