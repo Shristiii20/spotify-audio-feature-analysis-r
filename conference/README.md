@@ -20,5 +20,5 @@
 
 - [Research Report](./report) 
 - [Conference Poster](./poster) 
-- [Conference Certificate](./conference/certificate.png)
+- [Conference Certificate](./certificate.png)
 
