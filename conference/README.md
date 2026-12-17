@@ -17,6 +17,8 @@
 
 ## Conference Materials
 
-- [Research Report](../report)
-- [Conference Poster](../poster)
-- [Conference Certificate](./certificate.pdf)
+
+- [Research Report](./report) 
+- [Conference Poster](./poster) 
+- [Conference Certificate](./conference/certificate.png)
+
